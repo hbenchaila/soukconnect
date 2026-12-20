@@ -26,3 +26,10 @@ class PanierVide(ErreurSoukConnect):
 
 class TransitionInterdite(ErreurSoukConnect):
     """Le statut actuel de la commande n'autorise pas cette action."""
+
+class PaiementRefuse(ErreurSoukConnect):
+    """Un moyen de paiement refuse de débiter le montant demandé.
+
+    Levée par la passerelle bancaire (plafond dépassé, carte refusée)
+    et par PaiementLivraison (montant supérieur au plafond autorisé).
+    """
